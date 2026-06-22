@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MOA — World-Class Venues & Event Production</title>
+    <meta name="description" content="Detailed event hosting capabilities, venue technical specs, and corporate booking paths for the Mall of America.">
+    
+    <!-- Premium Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="styles.css">
+    <style>
+        .venue-hero {
+            height: 50vh;
+            display: flex;
+            align-items: center;
+            position: relative;
+            overflow: hidden;
+            border-bottom: 1px solid rgba(255,255,255,0.03);
+        }
+        .venue-hero-bg {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(rgba(5,5,5,0.5), rgba(5,5,5,0.95)), url('https://images.unsplash.com/photo-1540575467063-178a50c2df87?q=80&w=2070&auto=format&fit=crop') center/cover;
+            z-index: -1;
+        }
+        .back-nav {
+            position: absolute;
+            top: 2rem;
+            left: 5%;
+            z-index: 10;
+        }
+        .btn-back {
+            color: var(--text-primary);
+            text-decoration: none;
+            font-size: 0.8rem;
+            text-transform: uppercase;
+            letter-spacing: 0.15em;
+            display: inline-flex;
+            align-items: center;
+            gap: 0.75rem;
+            transition: var(--transition-luxury);
+        }
+        .btn-back:hover {
+            color: var(--accent);
+            transform: translateX(-5px);
+        }
+        .venue-grid-page {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 2.5rem;
+            margin-top: var(--spacing-lg);
+            margin-bottom: var(--spacing-xl);
+        }
+        .venue-card-luxury {
+            background-color: var(--bg-secondary);
+            border: 1px solid rgba(255,255,255,0.03);
+            border-radius: 12px;
+            overflow: hidden;
+            box-shadow: 0 20px 40px rgba(0,0,0,0.4);
+            transition: var(--transition-luxury);
+        }
+        .venue-card-luxury:hover {
+            transform: translateY(-8px);
+            border-color: rgba(197, 168, 128, 0.2);
+        }
+        .venue-card-img {
+            height: 240px;
+            overflow: hidden;
+        }
+        .venue-card-img img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: var(--transition-luxury);
+        }
+        .venue-card-luxury:hover .venue-card-img img {
+            transform: scale(1.06);
+        }
+        .venue-card-body {
+            padding: 2rem;
+        }
+        .venue-capacity {
+            font-size: 0.7rem;
+            font-weight: 600;
+            color: var(--accent);
+            letter-spacing: 0.1em;
+            text-transform: uppercase;
+            margin-bottom: 0.5rem;
+            display: block;
+        }
+        .venue-card-body h3 {
+            font-size: 1.35rem;
+            font-weight: 500;
+            margin-bottom: 0.75rem;
+        }
+        .venue-card-body p {
+            color: var(--text-secondary);
+            font-size: 0.9rem;
+            font-weight: 300;
+            line-height: 1.6;
+            margin-bottom: 1.5rem;
+        }
+        .venue-spec-list {
+            list-style: none;
+            border-top: 1px solid rgba(255,255,255,0.05);
+            padding-top: 1rem;
+            display: flex;
+            flex-direction: column;
+            gap: 0.5rem;
+        }
+        .venue-spec-list li {
+            font-size: 0.8rem;
+            color: var(--text-muted);
+            display: flex;
+            justify-content: space-between;
+        }
+        .venue-spec-list li span:last-child {
+            color: var(--text-primary);
+        }
+        @media (max-width: 1024px) {
+            .venue-grid-page {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Back Navigation -->
+    <div class="back-nav">
+        <a href="index.html" class="btn-back">
+            <i data-lucide="arrow-left"></i> Return to Vision
+        </a>
+    </div>
+
+    <!-- Venue Hero -->
+    <section class="venue-hero">
+        <div class="venue-hero-bg"></div>
+        <div class="container">
+            <span class="gold-badge">EXPANDED PRODUCTION MODULE</span>
+            <h1 class="hero-title-main" style="font-size: clamp(2.5rem, 5vw, 4rem);">World-Class Venues</h1>
+        </div>
+    </section>
+
+    <!-- Main Content Grid -->
+    <main class="container">
+        <div class="venue-grid-page">
+            <!-- Card 1 -->
+            <div class="venue-card-luxury">
+                <div class="venue-card-img">
+                    <img src="https://images.unsplash.com/photo-1492684223066-81342ee5ff30?q=80&w=2070&auto=format&fit=crop" alt="The Rotunda">
+                </div>
+                <div class="venue-card-body">
+                    <span class="venue-capacity">Capacity: 5,000+ Guests</span>
+                    <h3>The Rotunda</h3>
+                    <p>Our premier architectural showpiece. Features dynamic multi-level sightlines, standard concert staging support, and central hub flow.</p>
+                    <ul class="venue-spec-list">
+                        <li><span>Square Footage</span> <span>25,000 sq ft</span></li>
+                        <li><span>Acoustics</span> <span>Concert Grade</span></li>
+                        <li><span>Digital Display</span> <span>360° LED Wraps</span></li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- Card 2 -->
+            <div class="venue-card-luxury">
+                <div class="venue-card-img">
+                    <img src="https://images.unsplash.com/photo-1505373877841-8d25f7d46678?q=80&w=2012&auto=format&fit=crop" alt="Exposition Hall">
+                </div>
+                <div class="venue-card-body">
+                    <span class="venue-capacity">Capacity: 1,200 Seated</span>
+                    <h3>Exposition Hall</h3>
+                    <p>Ideal for trade shows, B2B product launches, corporate galas, and private banquets. Direct shipping bay access.</p>
+                    <ul class="venue-spec-list">
+                        <li><span>Square Footage</span> <span>18,000 sq ft</span></li>
+                        <li><span>Rigging Points</span> <span>80+ Approved</span></li>
+                        <li><span>Catering</span> <span>Full Service In-House</span></li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- Card 3 -->
+            <div class="venue-card-luxury">
+                <div class="venue-card-img">
+                    <img src="https://images.unsplash.com/photo-1514525253161-7a46d19cd819?q=80&w=1974&auto=format&fit=crop" alt="Premium Theaters">
+                </div>
+                <div class="venue-card-body">
+                    <span class="venue-capacity">Capacity: 400 - 800 Seats</span>
+                    <h3>Luxury Theater Suites</h3>
+                    <p>Plush stadium seating, advanced 4K laser projection, and Dolby Atmos audio. Engineered for VIP screenings, keynote lectures, and private panels.</p>
+                    <ul class="venue-spec-list">
+                        <li><span>Audio Tech</span> <span>Dolby Atmos</span></li>
+                        <li><span>Projection</span> <span>Barco 4K Laser</span></li>
+                        <li><span>Lounge Space</span> <span>Private Reception Area</span></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+        <div class="centered-header" style="margin-bottom: var(--spacing-xl);">
+            <span class="section-badge">BOOKING & INQUIRIES</span>
+            <h2 class="section-title-luxury" style="font-size: 2rem;">Ready to produce your next event?</h2>
+            <p class="section-desc-luxury centered" style="margin-bottom: 2rem;">
+                Get in touch with our event management office to review dates, technical riders, and custom configuration options.
+            </p>
+            <a href="mailto:events@mallofamerica.com?subject=Event%20Booking%20Inquiry" class="btn-gold-luxury">Request Spec Pack & Rates</a>
+        </div>
+    </main>
+
+    <!-- Scripts -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script>
+        lucide.createIcons();
+        gsap.fromTo('.venue-card-luxury', 
+            { y: 50, opacity: 0 }, 
+            { y: 0, opacity: 1, duration: 1.2, ease: "power3.out", stagger: 0.2, delay: 0.2 }
+        );
+    </script>
+</body>
+</html>

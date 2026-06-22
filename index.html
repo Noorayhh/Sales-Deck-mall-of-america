@@ -1,0 +1,433 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mall of America — Premium Interactive Sales Experience</title>
+    <meta name="description" content="An immersive, browser-based sales platform for the Mall of America. Designed for luxury tenants, global sponsors, and elite event organizers.">
+    
+    <!-- Premium Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <!-- Dimming Overlay for Left side of the viewport when menu is open -->
+    <div class="menu-overlay"></div>
+
+    <!-- Smooth Scroll Wrapper -->
+    <div id="app-container">
+        
+        <!-- Luxury Floating Header -->
+        <header class="luxury-header">
+            <div class="header-logo">
+                <span class="logo-main">MALL OF AMERICA</span>
+                <span class="logo-sub">PARTNERSHIP DECK</span>
+            </div>
+            
+            <div class="header-actions">
+                <a href="#contact" class="btn-nav-action">Inquire Now</a>
+                <button class="menu-trigger" aria-label="Toggle Menu">
+                    <span class="menu-trigger-line"></span>
+                    <span class="menu-trigger-line"></span>
+                </button>
+            </div>
+        </header>
+
+        <!-- Fullscreen Navigation Menu -->
+        <nav class="fullscreen-menu">
+            <div class="menu-bg"></div>
+            <div class="menu-container">
+                <div class="menu-column links-col">
+                    <ul class="menu-links">
+                        <li><a href="#hero" class="menu-link" data-index="01">The Vision</a></li>
+                        <li><a href="#stats" class="menu-link" data-index="02">The Scale</a></li>
+                        <li><a href="#retail" class="menu-link" data-index="03">Retail & Luxury</a></li>
+                        <li><a href="#attractions" class="menu-link" data-index="04">Attractions</a></li>
+                        <li><a href="#events" class="menu-link" data-index="05">Global Stage</a></li>
+                        <li><a href="#contact" class="menu-link" data-index="06">Leasing Paths</a></li>
+                    </ul>
+                </div>
+                <div class="menu-column info-col">
+                    <div class="menu-info-block">
+                        <h4>General Inquiries</h4>
+                        <p>info@moapartnerships.com</p>
+                        <p>+1 (952) 883-8800</p>
+                    </div>
+                    <div class="menu-info-block">
+                        <h4>Leasing Office</h4>
+                        <p>leasing@mallofamerica.com</p>
+                    </div>
+                    <div class="menu-socials">
+                        <a href="#">LinkedIn</a>
+                        <a href="#">Instagram</a>
+                        <a href="#">Vimeo</a>
+                    </div>
+                </div>
+            </div>
+        </nav>
+
+        <!-- HERO SECTION: Cinematic Intro -->
+        <section id="hero" class="hero-section">
+            <div class="hero-video-wrapper">
+                <div class="video-overlay-gradient"></div>
+                <img src="https://images.unsplash.com/photo-1519567281023-e18e19b52a51?q=80&w=2070&auto=format&fit=crop" alt="Cinematic Mall Aerial" class="hero-bg-media">
+            </div>
+            <div class="hero-content container">
+                <div class="hero-tagline-wrap">
+                    <span class="gold-badge">EXPERIENTIAL REAL ESTATE</span>
+                </div>
+                <h1 class="hero-title-main">
+                    The Epicenter of <br>
+                    <span class="text-serif text-gold">Modern Commerce.</span>
+                </h1>
+                <p class="hero-subtitle">
+                    More than a retail destination. A cultural landmark generating unrivaled foot traffic, emotional connection, and high-impact brand exposure.
+                </p>
+                <div class="hero-cta-group">
+                    <a href="#stats" class="btn-gold-luxury scroll-to-btn">Begin Exploration</a>
+                    <a href="#contact" class="btn-link-luxury">Skip to Leasing <i data-lucide="arrow-right"></i></a>
+                </div>
+            </div>
+            <div class="hero-footer-stats">
+                <div class="footer-stat-item">
+                    <span class="f-stat-num">40M+</span>
+                    <span class="f-stat-lbl">Annual Visitors</span>
+                </div>
+                <div class="footer-stat-item">
+                    <span class="f-stat-num">520+</span>
+                    <span class="f-stat-lbl">Global Brands</span>
+                </div>
+                <div class="footer-stat-item">
+                    <span class="f-stat-num">$1.9B</span>
+                    <span class="f-stat-lbl">Economic Activity</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- STATS SECTION: Data-Driven Impact -->
+        <section id="stats" class="stats-section">
+            <div class="container">
+                <div class="grid-2col">
+                    <div class="stats-text-col">
+                        <span class="section-badge">BY THE NUMBERS</span>
+                        <h2 class="section-title-luxury">
+                            Scale that drives <br>
+                            <span class="text-serif">unprecedented velocity.</span>
+                        </h2>
+                        <p class="section-desc-luxury">
+                            Mall of America operates on the scale of a major international metropolis. Hosting visitors from every corner of the globe, the property offers brands a media platform with reach that rivals digital channels.
+                        </p>
+                        <div class="demographic-card">
+                            <h4>Visitor Demographics</h4>
+                            <div class="demo-bar-wrap">
+                                <div class="demo-bar-item">
+                                    <div class="demo-bar-header">
+                                        <span>Out-of-State / International</span>
+                                        <span>40%</span>
+                                    </div>
+                                    <div class="demo-bar-line"><div class="demo-bar-fill" style="width: 40%"></div></div>
+                                </div>
+                                <div class="demo-bar-item">
+                                    <div class="demo-bar-header">
+                                        <span>Average Stay (2.5+ Hours)</span>
+                                        <span>85%</span>
+                                    </div>
+                                    <div class="demo-bar-line"><div class="demo-bar-fill" style="width: 85%"></div></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="stats-counter-col">
+                        <div class="luxury-counter-card">
+                            <div class="counter-num-wrap">
+                                <span class="counter-number" data-val="40">0</span><span class="counter-suffix">M+</span>
+                            </div>
+                            <span class="counter-label">Annual Traffic (Outperforming leading theme parks)</span>
+                        </div>
+                        <div class="luxury-counter-card">
+                            <div class="counter-num-wrap">
+                                <span class="counter-number" data-val="5.6">0.0</span><span class="counter-suffix">M</span>
+                            </div>
+                            <span class="counter-label">Square Feet of Premium Dynamic Space</span>
+                        </div>
+                        <div class="luxury-counter-card">
+                            <div class="counter-num-wrap">
+                                <span class="counter-number" data-val="520">0</span><span class="counter-suffix">+</span>
+                            </div>
+                            <span class="counter-label">World-Class Retail & Dining Concepts</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- RETAIL SECTION: The Luxury Wing & Galleries -->
+        <section id="retail" class="retail-section">
+            <div class="container">
+                <div class="retail-header-row">
+                    <div>
+                        <span class="section-badge">RETAIL PORTFOLIO</span>
+                        <h2 class="section-title-luxury">
+                            A showcase for <br>
+                            <span class="text-serif">flagship visionaries.</span>
+                        </h2>
+                    </div>
+                    <p class="section-desc-luxury max-500">
+                        Designed to elevate consumer interactions. MOA hosts custom concept layouts and exclusive luxury brand wings, maximizing dwell time and average spend per visitor.
+                    </p>
+                </div>
+            </div>
+
+            <!-- Sleek Horizontal Slider -->
+            <div class="luxury-slider-wrapper">
+                <div class="horizontal-scroll-container">
+                    <div class="horizontal-track">
+                        <!-- Card 1 -->
+                        <div class="luxury-slide-card">
+                            <div class="slide-image-wrapper">
+                                <img src="https://images.unsplash.com/photo-1441986300917-64674bd600d8?q=80&w=2070&auto=format&fit=crop" alt="The Luxury Collection">
+                            </div>
+                            <div class="slide-text-content">
+                                <span class="slide-card-tag">THE LUXURY COLLECTION</span>
+                                <h3>Sartorial Elegance</h3>
+                                <p>Dedicated high-end wing featuring iconic fashion houses, drawing affluent global tastemakers daily.</p>
+                            </div>
+                        </div>
+                        <!-- Card 2 -->
+                        <div class="luxury-slide-card">
+                            <div class="slide-image-wrapper">
+                                <img src="https://images.unsplash.com/photo-1567401893414-76b7b1e5a7a5?q=80&w=2070&auto=format&fit=crop" alt="Flagship Concept Stores">
+                            </div>
+                            <div class="slide-text-content">
+                                <span class="slide-card-tag">CONCEPT SPACES</span>
+                                <h3>Flagship Experiences</h3>
+                                <p>Double-height storefronts designed for experiential retail, interactive product launches, and brand world-building.</p>
+                            </div>
+                        </div>
+                        <!-- Card 3 -->
+                        <div class="luxury-slide-card">
+                            <div class="slide-image-wrapper">
+                                <img src="https://images.unsplash.com/photo-1555529771-835f59fc5efe?q=80&w=1974&auto=format&fit=crop" alt="Gastronomy & Lifestyle">
+                            </div>
+                            <div class="slide-text-content">
+                                <span class="slide-card-tag">LIFESTYLE & DINING</span>
+                                <h3>Curated Gastronomy</h3>
+                                <p>Award-winning culinary destinations and high-energy dining lounges that transform day visits into nightlife.</p>
+                            </div>
+                        </div>
+                        <!-- Card 4 -->
+                        <div class="luxury-slide-card">
+                            <div class="slide-image-wrapper">
+                                <img src="https://images.unsplash.com/photo-1473448912268-2022ce9509d8?q=80&w=2041&auto=format&fit=crop" alt="Theme Park Activations">
+                            </div>
+                            <div class="slide-text-content">
+                                <span class="slide-card-tag">ENTERTAINMENT</span>
+                                <h3>Experiential Hubs</h3>
+                                <p>Anchoring the mall with dynamic entertainment zones that lock in massive family foot traffic all year long.</p>
+                            </div>
+                        </div>
+                        <!-- Card 5 -->
+                        <div class="luxury-slide-card">
+                            <div class="slide-image-wrapper">
+                                <img src="https://images.unsplash.com/photo-1514525253161-7a46d19cd819?q=80&w=1974&auto=format&fit=crop" alt="Digital Media Screen">
+                            </div>
+                            <div class="slide-text-content">
+                                <span class="slide-card-tag">DIGITAL MEDIA</span>
+                                <h3>Impactful Displays</h3>
+                                <p>State-of-the-art DOOH screens and complete digital takeovers that broadcast your brand to millions.</p>
+                            </div>
+                        </div>
+                        <!-- Card 6 -->
+                        <div class="luxury-slide-card">
+                            <div class="slide-image-wrapper">
+                                <img src="https://images.unsplash.com/photo-1492684223066-81342ee5ff30?q=80&w=2070&auto=format&fit=crop" alt="Live Event Stadium">
+                            </div>
+                            <div class="slide-text-content">
+                                <span class="slide-card-tag">LIVE STAGES</span>
+                                <h3>Rotunda Activations</h3>
+                                <p>Massive open-air spaces perfect for hosting concerts, brand popups, and celebrity press runs.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ATTRACTIONS SECTION: Interactive Tab Showcase -->
+        <section id="attractions" class="attractions-section">
+            <div class="container">
+                <div class="centered-header">
+                    <span class="section-badge">THE DIFFERENTIATOR</span>
+                    <h2 class="section-title-luxury">
+                        Entertainment anchors <br>
+                        <span class="text-serif">generating permanent demand.</span>
+                    </h2>
+                    <p class="section-desc-luxury centered">
+                        Unlike traditional shopping centers, MOA features massive, permanent entertainment hubs that transform the property into a multi-day resort.
+                    </p>
+                </div>
+
+                <div class="interactive-tabs-container">
+                    <div class="tabs-list">
+                        <button class="tab-trigger active" data-tab="universe">Nickelodeon Universe</button>
+                        <button class="tab-trigger" data-tab="sealife">Sea Life Aquarium</button>
+                        <button class="tab-trigger" data-tab="flyover">FlyOver America</button>
+                    </div>
+
+                    <div class="tab-panes">
+                        <!-- Pane 1 -->
+                        <div class="tab-pane active" id="universe">
+                            <div class="tab-grid">
+                                <div class="tab-image">
+                                    <img src="https://images.unsplash.com/photo-1513885045260-6b3086b24c17?q=80&w=2070&auto=format&fit=crop" alt="Nickelodeon Universe">
+                                </div>
+                                <div class="tab-text">
+                                    <h3>Nickelodeon Universe</h3>
+                                    <p class="highlight-text">The largest indoor theme park in the United States.</p>
+                                    <p>Spanning 7 acres at the center of the mall, this theme park features 27 rides, drawing millions of families annually and ensuring constant, high-volume baseline foot traffic 365 days a year.</p>
+                                    <ul class="benefit-list">
+                                        <li><i data-lucide="check"></i> Co-branding opportunities</li>
+                                        <li><i data-lucide="check"></i> Cross-promotional marketing integration</li>
+                                        <li><i data-lucide="check"></i> Exclusive corporate buyout capabilities</li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                        <!-- Pane 2 -->
+                        <div class="tab-pane" id="sealife">
+                            <div class="tab-grid">
+                                <div class="tab-image">
+                                    <img src="https://images.unsplash.com/photo-1582967788606-a171c1080cb0?q=80&w=2069&auto=format&fit=crop" alt="Sea Life Aquarium">
+                                </div>
+                                <div class="tab-text">
+                                    <h3>Sea Life Aquarium</h3>
+                                    <p class="highlight-text">Minnesota's largest aquarium experience.</p>
+                                    <p>A massive 1.3 million gallon walk-through underwater tunnel showcasing over 10,000 sea creatures. An educational and tourist magnet driving high dwell times and repeat visits.</p>
+                                    <ul class="benefit-list">
+                                        <li><i data-lucide="check"></i> VIP event hosting venues</li>
+                                        <li><i data-lucide="check"></i> Custom sponsorship integrations</li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                        <!-- Pane 3 -->
+                        <div class="tab-pane" id="flyover">
+                            <div class="tab-grid">
+                                <div class="tab-image">
+                                    <img src="https://images.unsplash.com/photo-1473448912268-2022ce9509d8?q=80&w=2041&auto=format&fit=crop" alt="FlyOver America">
+                                </div>
+                                <div class="tab-text">
+                                    <h3>FlyOver America</h3>
+                                    <p class="highlight-text">Immersive flight simulation technology.</p>
+                                    <p>A state-of-the-art flight ride that uses virtual reality effects, mist, wind, and scents to give riders a breathtaking aerial tour of the nation's landmarks.</p>
+                                    <ul class="benefit-list">
+                                        <li><i data-lucide="check"></i> Tech-forward brand alignments</li>
+                                        <li><i data-lucide="check"></i> High-conversion ticketing promos</li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- EVENTS SECTION: The Global Stage -->
+        <section id="events" class="events-section-luxury">
+            <div class="container">
+                <div class="split-luxury-grid">
+                    <div class="media-column-luxury">
+                        <div class="frame-decor">
+                            <img src="https://images.unsplash.com/photo-1459749411175-04bf5292ceea?q=80&w=2070&auto=format&fit=crop" alt="Rotunda Live Concert">
+                            <div class="media-badge">400+ EVENTS YEARLY</div>
+                        </div>
+                    </div>
+                    <div class="content-column-luxury">
+                        <span class="section-badge">BRAND ACTIVATION</span>
+                        <h2 class="section-title-luxury">
+                            A global stage <br>
+                            <span class="text-serif">for cultural moments.</span>
+                        </h2>
+                        <p class="section-desc-luxury">
+                            From international music artists and blockbuster movie premieres to high-profile political events and charity galas. The legendary Huntington Bank Rotunda acts as the property's town square.
+                        </p>
+                        
+                        <div class="event-spaces-accordion">
+                            <div class="accordion-item active">
+                                <div class="accordion-title">The Huntington Bank Rotunda <i data-lucide="plus"></i></div>
+                                <div class="accordion-content">
+                                    <p>Capacity for 5,000+ guests. Multi-level viewing galleries, professional concert-grade acoustics, and massive digital displays make this the ultimate live branding space in the Midwest.</p>
+                                </div>
+                            </div>
+                            <div class="accordion-item">
+                                <div class="accordion-title">Executive Exposition Spaces <i data-lucide="plus"></i></div>
+                                <div class="accordion-content">
+                                    <p>Flexible convention and trade show setups with comprehensive catering and production support, suitable for B2B expos, summits, and large-scale consumer product shows.</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="events-cta-group">
+                            <a href="events.html" class="btn-gold-luxury">Explore Event Capabilities</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- CTA SECTION: Actionable Leasing Portals -->
+        <section id="contact" class="contact-section-luxury">
+            <div class="container">
+                <div class="cta-luxury-inner">
+                    <span class="section-badge gold">PARTNERSHIP INQUIRIES</span>
+                    <h2 class="cta-title-luxury">Establish your presence.</h2>
+                    <p class="cta-desc-luxury">
+                        Connect with our commercial leasing and corporate sponsorship teams to craft a bespoke partnership model.
+                    </p>
+
+                    <div class="leasing-cards-grid">
+                        <!-- Card 1 -->
+                        <div class="leasing-card-luxury">
+                            <div class="card-icon"><i data-lucide="store"></i></div>
+                            <h3>Retail Leasing</h3>
+                            <p>Bespoke spaces for flagships, luxury boutiques, popup concept spaces, and inline stores.</p>
+                            <a href="mailto:leasing@mallofamerica.com?subject=Retail%20Leasing%20Inquiry" class="btn-card-action">Inquire <i data-lucide="arrow-right"></i></a>
+                        </div>
+                        <!-- Card 2 -->
+                        <div class="leasing-card-luxury">
+                            <div class="card-icon"><i data-lucide="award"></i></div>
+                            <h3>Sponsorship & Media</h3>
+                            <p>Digital Out-of-Home network takeovers, experiential zones, and custom sponsorship alignments.</p>
+                            <a href="mailto:partnerships@mallofamerica.com?subject=Sponsorship%20Inquiry" class="btn-card-action">Inquire <i data-lucide="arrow-right"></i></a>
+                        </div>
+                        <!-- Card 3 -->
+                        <div class="leasing-card-luxury">
+                            <div class="card-icon"><i data-lucide="calendar"></i></div>
+                            <h3>Venue Booking</h3>
+                            <p>Reserve the Rotunda, exposition spaces, or theater venues for concerts, launches, and galas.</p>
+                            <a href="events.html" class="btn-card-action">View Specs <i data-lucide="arrow-right"></i></a>
+                        </div>
+                    </div>
+
+                    <footer class="luxury-footer">
+                        <p>&copy; 2026 Mall of America Partnerships & Leasing Deck. Developed for evaluation purposes.</p>
+                    </footer>
+                </div>
+            </div>
+        </section>
+
+    </div>
+
+    <!-- Scripts -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollToPlugin.min.js"></script>
+    
+    <script src="app.js"></script>
+</body>
+</html>
